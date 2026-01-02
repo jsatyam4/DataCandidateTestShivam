@@ -14,3 +14,5 @@ Provided, is a skeleton XSLT `add-transforms-here.xsl` and a sample XML `fake_bo
   3. A `contributors` section with each author from the book-part and from the book level
 
 **_You may assume that each book will always have a unique ID, and each book-part will always have an ID that is unique per book_**
+
+Please use the XsltTestRunner class to test your XSLT and view your current output.  You may use and extend XsltTestEvaluator to see whether some basic and incomplete tests pass on your current output.  Include all additions/updates in your PR, including comments on any additions, for us to review as a part of your evaluation.
