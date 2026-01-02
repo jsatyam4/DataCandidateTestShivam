@@ -1,0 +1,44 @@
+<book id="1234" xd="2025-01-02">
+	<book-meta>
+			<title>Favorite XML Transforms</title>
+			<author>
+				<fname>Bruce</fname>
+				<lname>Banner</lname>
+				<associations>
+					<association>University of Hulk</association>
+				</associations>
+			</author>
+	</book-meta>
+	<book-part id="1" type="front-matter">
+			<title>Intro to Favorite XML Transform</title>
+			<body>
+				<p>This book has not been written yet</p>
+			</body>
+	</book-part>
+	<book-part id="2" type="chapter">
+			<title>First Favorite XML Transform</title>
+			<body>
+				<p>This is the 1st chapter of the book</p>
+			</body>
+			<author>
+				<fname>Bruce</fname>
+				<lname>Wayne</lname>
+				<associations>
+					<association>Batman University</association>
+				</associations>
+			</author>
+	</book-part>
+	<book-part id="3" type="chapter">
+			<title>Second Favorite XML Transform</title>
+			<body>
+				<p>This is the 2nd chapter of the book</p>
+			</body>
+	</book-part>
+	<book-part id="4" type="back-matter">
+			<title>Index</title>
+			<body>
+				<p>Lesson 1: first lesson</p>
+				<p>Lesson 2: first lesson</p>
+			</body>
+	</book-part>
+</book>

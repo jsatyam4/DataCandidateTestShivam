@@ -1,0 +1,9 @@
+target
+target/*
+noopOutput.xml
+resultDocs/*
+.settings
+.settings/*
+.project
+.project/*
+.classpath
